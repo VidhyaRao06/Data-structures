@@ -2,7 +2,7 @@
 Linked List, Stack, Queue
 
 
-//BUILD COMMANDS
+//BUILD COMMAND
 -g++ linkedlist.cpp -o linkedlist
 -g++ stack.cpp -o stack
 -g++ queue.cpp -o queue
